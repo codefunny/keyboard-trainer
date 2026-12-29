@@ -11,15 +11,26 @@
   <main class="shell">
     <header><a class="brand" href="./"><span class="brand-icon">⌘</span> KEYFLOW<span class="brand-caption">键盘训练室</span></a><span class="header-note"><i></i> 把每一次敲击，变成肌肉记忆</span></header>
     <section class="intro"><div><div class="eyebrow">FIND YOUR RHYTHM</div><h1>专注指尖，<span>进入心流。</span></h1><p>从容敲下每一个字符，让速度与准确自然发生。</p></div><div class="daily"><span>YOUR PERSONAL BEST</span><strong id="best">— <small>WPM</small></strong><span>本机历史最佳</span></div></section>
+    <section class="journey" aria-label="专项训练课程">
+      <div class="section-heading"><div><span class="eyebrow">YOUR LEARNING JOURNEY</span><h2>每一关，都更进一步。</h2></div><span id="overallProgress" class="progress-caption"></span></div>
+      <div class="theme-grid" id="themes" aria-label="选择训练主题"></div>
+      <div class="path-heading"><h3 id="themeTitle"></h3><span>依次通关解锁 · 已通过关卡可随时重练</span></div>
+      <div id="levels" class="levels" aria-label="训练关卡"></div>
+    </section>
     <section class="workspace" aria-label="键盘训练">
-      <div class="toolbar"><div class="tabs" aria-label="训练模式"><button class="tab active" data-mode="words" aria-pressed="true">英文单词</button><button class="tab" data-mode="letters" aria-pressed="false">字母指法</button><button class="tab" data-mode="code" aria-pressed="false">符号与数字</button></div><div class="durations" aria-label="训练时长"><span>◷</span><button data-time="30" class="active" aria-pressed="true">30s</button><button data-time="60" aria-pressed="false">60s</button><button data-time="120" aria-pressed="false">120s</button></div></div>
+      <div class="training-switch" aria-label="练习类型"><button id="challengeMode" class="active" aria-pressed="true">专项闯关</button><button id="freeMode" aria-pressed="false">自由练习</button><span id="sessionLabel"></span></div>
+      <div id="lessonBrief" class="lesson-brief"><div><span class="eyebrow" id="lessonNumber"></span><h3 id="lessonTitle"></h3><p id="lessonTip"></p></div><div id="lessonGoals" class="lesson-goals"></div></div>
+      <p id="challengeRules" class="challenge-rules">限时内完整正确输入，且达到目标准确率即可通关。通关 ★ · 超目标 2% ★★ · 准确率 ≥99% 且用时 ≤70% ★★★</p>
+      <div class="toolbar" id="freeToolbar" hidden><div class="tabs" aria-label="训练模式"><button class="tab active" data-mode="words" aria-pressed="true">英文单词</button><button class="tab" data-mode="letters" aria-pressed="false">字母指法</button><button class="tab" data-mode="code" aria-pressed="false">符号与数字</button></div><div class="durations" aria-label="训练时长"><span>◷</span><button data-time="30" class="active" aria-pressed="true">30s</button><button data-time="60" aria-pressed="false">60s</button><button data-time="120" aria-pressed="false">120s</button></div></div>
       <div class="stats"><div><span>打字速度</span><strong id="wpm">0<small>WPM</small></strong></div><div><span>准确率</span><strong id="accuracy">100<small>%</small></strong></div><div><span>正确字符</span><strong id="correct">0<small>CHAR</small></strong></div><div class="time-stat"><span>剩余时间</span><strong id="time">30<small>SEC</small></strong></div></div>
       <div class="practice" id="practice"><div class="practice-top"><span id="status"><i></i> 准备就绪</span><span>保持节奏，准确优先</span></div><div class="typing-area" id="typingArea"><div id="passage" aria-hidden="true"></div><textarea id="typingInput" aria-label="打字练习输入区，请按显示的字符输入" autocomplete="off" autocapitalize="off" spellcheck="false" inputmode="text"></textarea></div><div class="practice-bottom"><span id="hint">点击此处，或直接开始输入</span><button id="restart" title="重新开始 (Esc)">↻ <span>重新开始</span><kbd>Esc</kbd></button></div><div class="progress"><div id="progressBar"></div></div></div>
-      <div id="result" class="result" hidden aria-live="polite"><span class="eyebrow">SESSION COMPLETE</span><h2>又一次，超越自己。</h2><p id="resultText"></p><button id="again">再练一轮 <span>↗</span></button></div>
+      <div id="result" class="result" hidden aria-live="polite" tabindex="-1"><div class="result-medal" id="resultMedal">✦</div><span class="eyebrow" id="resultEyebrow">SESSION COMPLETE</span><h2 id="resultTitle">又一次，超越自己。</h2><div id="resultStars" class="result-stars"></div><p id="resultText"></p><p id="resultFeedback"></p><div class="result-actions"><button id="again">再练一轮 ↻</button><button id="nextLevel" hidden>挑战下一关 ↗</button></div></div>
     </section>
     <section class="keyboard-section"><div class="keyboard-label"><span><i></i> 跟随高亮，找到下一个按键</span><span>建议使用英文输入法</span></div><div id="keyboard" class="keyboard" aria-hidden="true"></div><div class="finger-guide"><span><i class="left-dot"></i> 左手区域</span><span>F / J 凸点是你的起始坐标</span><span><i class="right-dot"></i> 右手区域</span></div></section>
     <footer><span>LESS HURRY. MORE FLOW.</span><span>用一点点练习，积累每一天的进步 <span class="spark">✳</span></span></footer>
   </main>
+  <div id="celebration" class="celebration" aria-hidden="true"></div>
+  <script src="curriculum.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
