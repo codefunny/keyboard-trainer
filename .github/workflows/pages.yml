@@ -44,8 +44,13 @@ jobs:
         run: node --test portal/tests/*.test.js
       - name: Prepare static website
         run: |
-          mkdir -p _site/keyboard-trainer _site/english-path/licenses
-          cp portal/index.html portal/style.css portal/app.js portal/projects.js _site/
+          mkdir -p _site/portal-assets _site/keyboard-trainer _site/english-path/licenses
+          cp portal/index.html _site/
+          cp portal/style.css portal/app.js portal/projects.js _site/portal-assets/
+          cp portal/legacy.js _site/app.js
+          cp portal/style.css _site/style.css
+          cp keyboard-trainer/curriculum.js _site/
+          cp portal/projects.js _site/projects.js
           cp keyboard-trainer/index.html keyboard-trainer/style.css keyboard-trainer/app.js keyboard-trainer/curriculum.js _site/keyboard-trainer/
           cp english-path/index.html english-path/style.css english-path/app.js english-path/course.js english-path/vocabulary.js english-path/VOCABULARY-SOURCES.md _site/english-path/
           cp english-path/licenses/* _site/english-path/licenses/
