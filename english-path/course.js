@@ -1,5 +1,8 @@
 (function(root) {
   'use strict';
+  const vocabulary = typeof module !== 'undefined' && module.exports ? require('./vocabulary') : root.LeafVocabulary;
+  const vocabularyById = new Map(vocabulary.map(word => [word.id, word]));
+  const legacyIds = new Map(vocabulary.flatMap(word => word.legacyIds.map(id => [id, word.id])));
   const topics = [
     {name:'我的一天', en:'A small start', words:'wake|醒来|wake up;early|早的|an early start;breakfast|早餐|have breakfast;leave|离开|leave home;arrive|到达|arrive at work;busy|忙碌的|a busy day;rest|休息|take a rest;evening|傍晚|this evening;usually|通常|usually walk;before|在……之前|before dinner;after|在……之后|after lunch;together|一起|work together', person:'Mia', place:'a small town', action:'walk to the park', object:'a notebook', reason:'it helps me notice small changes', detail:'The trees look different in the morning light.', goal:'keep a short diary', prompt:'介绍你的一天，说明你什么时候学习，以及为什么选择这个时间。', question:'What does the writer want to keep?', answer:'A short diary.', distractors:['A busy shop.','A large garden.']},
     {name:'家与社区', en:'A place to belong', words:'home|家|at home;street|街道|a quiet street;near|附近|near my home;neighbor|邻居|a kind neighbor;quiet|安静的|a quiet place;window|窗户|open the window;room|房间|a small room;clean|清洁的|keep it clean;share|分享|share a meal;welcome|欢迎|welcome a friend;corner|角落|on the corner;visit|拜访|visit a neighbor', person:'Leo', place:'a quiet street', action:'visit my neighbor', object:'a small plant', reason:'it makes our home feel warm', detail:'There is a little shop on the corner of our street.', goal:'make a simple guide to my neighborhood', prompt:'给新邻居写一段欢迎介绍，说明附近两个地方及其用途。', question:'Where is the little shop?', answer:'On the corner of the street.', distractors:['Inside the station.','Beside a large lake.']},
@@ -11,18 +14,6 @@
     {name:'健康与运动', en:'Small steps, better days', words:'walk|走路|take a walk;water|水|drink water;sleep|睡觉|sleep well;exercise|锻炼|gentle exercise;tired|疲劳的|feel tired;energy|精力|more energy;body|身体|move your body;break|休息|take a break;regular|规律的|regular exercise;enough|足够的|enough sleep;better|更好的|feel better;balance|平衡|find a balance', person:'Oliver', place:'a neighborhood near a park', action:'go for a short walk', object:'a bottle of water', reason:'it gives me more energy for the day', detail:'There is a safe walking path beside the river.', goal:'describe a healthy daily routine', prompt:'分享一个让你感觉更好的日常习惯，用两条理由和一个例子说明。', question:'Where is the walking path?', answer:'Beside the river.', distractors:['Under the office.','On the airport roof.']},
     {name:'旅行与住宿', en:'A short journey', words:'travel|旅行|travel by train;hotel|旅馆|book a hotel;book|预订|book a room;stay|停留|stay for two nights;return|返回|return home;information|信息|useful information;luggage|行李|carry luggage;check|检查|check the address;arrange|安排|arrange a visit;comfortable|舒适的|a comfortable room;include|包括|include breakfast;reservation|预订|confirm a reservation', person:'Sophie', place:'a small coastal town', action:'plan a short trip', object:'a travel notebook', reason:'it helps me prepare without feeling worried', detail:'The guest house is a ten-minute walk from the beach.', goal:'write an email to ask about a room', prompt:'给旅馆写一封询问信，说明日期、人数，并询问价格和早餐。', question:'How far is the guest house from the beach?', answer:'A ten-minute walk.', distractors:['A three-hour flight.','A full day by train.']},
     {name:'回顾与成长', en:'Look how far you have come', words:'progress|进步|make progress;goal|目标|reach a goal;challenge|挑战|a small challenge;confident|自信的|feel confident;compare|比较|compare two drafts;notice|注意到|notice a change;explain|解释|explain an idea;reason|理由|give a reason;continue|继续|continue learning;success|成功|a small success;support|支持|support a friend;achieve|实现|achieve a goal', person:'Jack', place:'a town surrounded by trees', action:'review my learning notes', object:'my first diary', reason:'it shows me how much I have learned', detail:'My first page has only five short sentences.', goal:'write a letter to my future self', prompt:'给未来的自己写一封信，回顾进步、说明困难，并提出下一阶段的计划。', question:'How many sentences are on the first page?', answer:'Five short sentences.', distractors:['A hundred long sentences.','No sentences at all.']}
-  ];
-  const examples = [
-    ['I wake up at seven.','We made an early start.','I have breakfast at home.','She will leave home soon.','We arrive at work at nine.','It is a busy day.','Please take a rest.','I will read this evening.','I usually walk to school.','Wash your hands before dinner.','We talk after lunch.','We work together every day.'],
-    ['I feel happy at home.','We live on a quiet street.','There is a park near my home.','My neighbor is kind.','I need a quiet place to read.','Please open the window.','This is a small room.','We keep it clean.','We share a meal on Sunday.','We welcome a friend into our home.','The shop is on the corner.','I want to visit a neighbor.'],
-    ['I buy fruit at the market.','We eat fresh fruit every day.','I need to buy some bread.','That is a good price.','Let us choose a meal.','I cook dinner with my brother.','He wants a bowl of rice.','I like green vegetables.','We have enough food for everyone.','This apple has a sweet taste.','She packs a healthy lunch.','This is a simple recipe.'],
-    ['I will meet you at the station.','You can buy a ticket here.','Turn left at the next street.','Go straight for two minutes.','The bank is across the road.','The walk takes ten minutes.','It was a short journey.','Can you read a map?','Please do not arrive late.','We wait for a bus near the park.','Follow the signs to the exit.','You can ask for directions.'],
-    ['I want to learn a skill.','Daily practice helps me improve.','I try to remember a phrase each day.','It is easy to forget a word.','Please repeat a sentence after me.','I checked the meaning of a word.','Can you give an example?','My reading skills improve slowly.','It is fine to make a mistake.','I review a lesson after dinner.','We can build a habit together.','Be patient with yourself.'],
-    ['I work in the office.','We have a meeting at ten.','Please send a message to Ben.','I need to reply to an email.','Please let me know the time.','This is a polite request.','We are working on a small project.','I will finish a task before lunch.','We worked hard to meet a deadline.','Please attach a file to your email.','I am available on Monday.','Can you confirm the time?'],
-    ['We visit friends at the weekend.','I enjoy reading short stories.','Photography is a new hobby for me.','I will invite a friend to dinner.','She wants to join a club.','We spend time outside.','The children play outside after school.','May I take a photo?','I like to relax at home.','Let us make a plan for Saturday.','Perhaps tomorrow will be sunny.','It was a new experience for us.'],
-    ['Let us take a walk after lunch.','Remember to drink water.','I sleep well after a quiet evening.','Gentle exercise can help me relax.','I feel tired after work.','I have more energy in the morning.','Stand up and move your body.','It is time to take a break.','I enjoy regular exercise.','We all need enough sleep.','I feel better today.','I try to find a balance between work and rest.'],
-    ['We travel by train in summer.','I need to book a hotel.','Can I book a room for two nights?','We will stay for two nights.','I return home on Sunday.','Thank you for the useful information.','I do not want to carry luggage far.','Please check the address before you leave.','We will arrange a visit next week.','This is a comfortable room.','Does the price include breakfast?','Please confirm a reservation for two people.'],
-    ['We make progress through practice.','I hope to reach a goal this month.','Try a small challenge every day.','I feel confident about this task.','I compare two drafts to find changes.','You may notice a change after a week.','Can you explain an idea in simple words?','Please give a reason for your choice.','I want to continue learning.','Finishing my first email was a small success.','We can support a friend who is learning.','It takes time to achieve a goal.']
   ];
   const grammar = [
     [
@@ -85,7 +76,7 @@
     const topic = topics[unit], text = reading(topic, phase);
     return {day,phase,unit,cycle,topic,text,grammar:grammar[phase][unit],wordCount:countWords(text),week:Math.ceil(day/7), weekly:day%7===0 || day===90,
       writingTarget:day%7===0 || day===90 ? [50,80,100][phase] : [25,50,100][phase],
-      vocabulary:topic.words.split(';').map((word,index)=>{const [en,zh,collocation]=word.split('|');return {id:`${unit}-${index}`,en,zh,collocation,example:examples[unit][index]};})};
+      vocabulary:vocabulary.slice(Math.floor((day-1)*vocabulary.length/90), Math.floor(day*vocabulary.length/90))};
   }
   function completed(state, day) {
     const record = state.days?.[day]; return !!record && (record.mode===30 ? tasks30 : tasks60).every(t=>record.tasks?.[t.id]);
@@ -105,13 +96,17 @@
       if(Number.isInteger(r.quiz) && r.quiz>=0 && r.quiz<=2)record.quiz=r.quiz;
       next.days[day]=record;
     }
-    for(const key of Object.keys(raw.vocab||{}).slice(0,500)) {
-      const r=raw.vocab[key]; if(!/^\d+-\d+$/.test(key)||!r||typeof r!=='object')continue;
-      next.vocab[key]={level:Math.max(0,Math.min(5,Math.floor(Number(r.level)||0))),due:Math.max(1,Math.min(120,Math.floor(Number(r.due)||1))),lastDay:Math.max(0,Math.min(90,Math.floor(Number(r.lastDay)||0)))};
+    for(const key of Object.keys(raw.vocab||{}).slice(0,2500)) {
+      const id = vocabularyById.has(key) ? key : legacyIds.get(key);
+      const r=raw.vocab[key]; if(!id||!r||typeof r!=='object')continue;
+      const value={level:Math.max(0,Math.min(5,Math.floor(Number(r.level)||0))),due:Math.max(1,Math.min(120,Math.floor(Number(r.due)||1))),lastDay:Math.max(0,Math.min(90,Math.floor(Number(r.lastDay)||0)))};
+      const previous=next.vocab[id];
+      if(!previous || value.level>previous.level) next.vocab[id]=value;
+      else if(value.level===previous.level) { previous.due=Math.min(previous.due,value.due); previous.lastDay=Math.max(previous.lastDay,value.lastDay); }
     }
     next.notes=(Array.isArray(raw.notes)?raw.notes:[]).slice(0,200).filter(x=>x&&typeof x.en==='string'&&typeof x.zh==='string').map(x=>({en:x.en.slice(0,100),zh:x.zh.slice(0,300)}));
     return next;
   }
-  const api={topics,phases,tasks60,tasks30,lesson,countWords,sentences,normalize,completed,emptyState,validateState};
+  const api={vocabulary,vocabularyById,legacyIds,topics,phases,tasks60,tasks30,lesson,countWords,sentences,normalize,completed,emptyState,validateState};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.EnglishCourse=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

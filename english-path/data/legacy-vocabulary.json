@@ -1,0 +1,962 @@
+[
+  {
+    "id": "0-0",
+    "en": "wake",
+    "zh": "醒来",
+    "collocation": "wake up",
+    "example": "I wake up at seven.",
+    "exampleZh": "我七点醒来。"
+  },
+  {
+    "id": "0-1",
+    "en": "early",
+    "zh": "早的",
+    "collocation": "an early start",
+    "example": "We made an early start.",
+    "exampleZh": "我们很早就出发了。"
+  },
+  {
+    "id": "0-2",
+    "en": "breakfast",
+    "zh": "早餐",
+    "collocation": "have breakfast",
+    "example": "I have breakfast at home.",
+    "exampleZh": "我在家吃早餐。"
+  },
+  {
+    "id": "0-3",
+    "en": "leave",
+    "zh": "离开",
+    "collocation": "leave home",
+    "example": "She will leave home soon.",
+    "exampleZh": "她很快就会离开家。"
+  },
+  {
+    "id": "0-4",
+    "en": "arrive",
+    "zh": "到达",
+    "collocation": "arrive at work",
+    "example": "We arrive at work at nine.",
+    "exampleZh": "我们九点到单位。"
+  },
+  {
+    "id": "0-5",
+    "en": "busy",
+    "zh": "忙碌的",
+    "collocation": "a busy day",
+    "example": "It is a busy day.",
+    "exampleZh": "今天很忙。"
+  },
+  {
+    "id": "0-6",
+    "en": "rest",
+    "zh": "休息",
+    "collocation": "take a rest",
+    "example": "Please take a rest.",
+    "exampleZh": "请休息一下。"
+  },
+  {
+    "id": "0-7",
+    "en": "evening",
+    "zh": "傍晚",
+    "collocation": "this evening",
+    "example": "I will read this evening.",
+    "exampleZh": "今晚我会阅读。"
+  },
+  {
+    "id": "0-8",
+    "en": "usually",
+    "zh": "通常",
+    "collocation": "usually walk",
+    "example": "I usually walk to school.",
+    "exampleZh": "我通常走路上学。"
+  },
+  {
+    "id": "0-9",
+    "en": "before",
+    "zh": "在……之前",
+    "collocation": "before dinner",
+    "example": "Wash your hands before dinner.",
+    "exampleZh": "晚饭前要洗手。"
+  },
+  {
+    "id": "0-10",
+    "en": "after",
+    "zh": "在……之后",
+    "collocation": "after lunch",
+    "example": "We talk after lunch.",
+    "exampleZh": "我们午饭后聊天。"
+  },
+  {
+    "id": "0-11",
+    "en": "together",
+    "zh": "一起",
+    "collocation": "work together",
+    "example": "We work together every day.",
+    "exampleZh": "我们每天一起工作。"
+  },
+  {
+    "id": "1-0",
+    "en": "home",
+    "zh": "家",
+    "collocation": "at home",
+    "example": "I feel happy at home.",
+    "exampleZh": "我在家感到很开心。"
+  },
+  {
+    "id": "1-1",
+    "en": "street",
+    "zh": "街道",
+    "collocation": "a quiet street",
+    "example": "We live on a quiet street.",
+    "exampleZh": "我们住在一条安静的街上。"
+  },
+  {
+    "id": "1-2",
+    "en": "near",
+    "zh": "附近",
+    "collocation": "near my home",
+    "example": "There is a park near my home.",
+    "exampleZh": "我家附近有一个公园。"
+  },
+  {
+    "id": "1-3",
+    "en": "neighbor",
+    "zh": "邻居",
+    "collocation": "a kind neighbor",
+    "example": "My neighbor is kind.",
+    "exampleZh": "我的邻居很友善。"
+  },
+  {
+    "id": "1-4",
+    "en": "quiet",
+    "zh": "安静的",
+    "collocation": "a quiet place",
+    "example": "I need a quiet place to read.",
+    "exampleZh": "我需要一个安静的地方阅读。"
+  },
+  {
+    "id": "1-5",
+    "en": "window",
+    "zh": "窗户",
+    "collocation": "open the window",
+    "example": "Please open the window.",
+    "exampleZh": "请打开窗户。"
+  },
+  {
+    "id": "1-6",
+    "en": "room",
+    "zh": "房间",
+    "collocation": "a small room",
+    "example": "This is a small room.",
+    "exampleZh": "这是一个小房间。"
+  },
+  {
+    "id": "1-7",
+    "en": "clean",
+    "zh": "清洁的",
+    "collocation": "keep it clean",
+    "example": "We keep it clean.",
+    "exampleZh": "我们保持它干净。"
+  },
+  {
+    "id": "1-8",
+    "en": "share",
+    "zh": "分享",
+    "collocation": "share a meal",
+    "example": "We share a meal on Sunday.",
+    "exampleZh": "我们星期天一起吃饭。"
+  },
+  {
+    "id": "1-9",
+    "en": "welcome",
+    "zh": "欢迎",
+    "collocation": "welcome a friend",
+    "example": "We welcome a friend into our home.",
+    "exampleZh": "我们欢迎一位朋友到家里来。"
+  },
+  {
+    "id": "1-10",
+    "en": "corner",
+    "zh": "角落",
+    "collocation": "on the corner",
+    "example": "The shop is on the corner.",
+    "exampleZh": "商店在拐角处。"
+  },
+  {
+    "id": "1-11",
+    "en": "visit",
+    "zh": "拜访",
+    "collocation": "visit a neighbor",
+    "example": "I want to visit a neighbor.",
+    "exampleZh": "我想去拜访一位邻居。"
+  },
+  {
+    "id": "2-0",
+    "en": "market",
+    "zh": "市场",
+    "collocation": "at the market",
+    "example": "I buy fruit at the market.",
+    "exampleZh": "我在市场买水果。"
+  },
+  {
+    "id": "2-1",
+    "en": "fresh",
+    "zh": "新鲜的",
+    "collocation": "fresh fruit",
+    "example": "We eat fresh fruit every day.",
+    "exampleZh": "我们每天吃新鲜水果。"
+  },
+  {
+    "id": "2-2",
+    "en": "buy",
+    "zh": "购买",
+    "collocation": "buy some bread",
+    "example": "I need to buy some bread.",
+    "exampleZh": "我需要买一些面包。"
+  },
+  {
+    "id": "2-3",
+    "en": "price",
+    "zh": "价格",
+    "collocation": "a good price",
+    "example": "That is a good price.",
+    "exampleZh": "这个价格不错。"
+  },
+  {
+    "id": "2-4",
+    "en": "choose",
+    "zh": "选择",
+    "collocation": "choose a meal",
+    "example": "Let us choose a meal.",
+    "exampleZh": "我们选一道饭菜吧。"
+  },
+  {
+    "id": "2-5",
+    "en": "cook",
+    "zh": "做饭",
+    "collocation": "cook dinner",
+    "example": "I cook dinner with my brother.",
+    "exampleZh": "我和哥哥一起做晚饭。"
+  },
+  {
+    "id": "2-6",
+    "en": "rice",
+    "zh": "米饭",
+    "collocation": "a bowl of rice",
+    "example": "He wants a bowl of rice.",
+    "exampleZh": "他想要一碗米饭。"
+  },
+  {
+    "id": "2-7",
+    "en": "vegetable",
+    "zh": "蔬菜",
+    "collocation": "green vegetables",
+    "example": "I like green vegetables.",
+    "exampleZh": "我喜欢绿色蔬菜。"
+  },
+  {
+    "id": "2-8",
+    "en": "enough",
+    "zh": "足够的",
+    "collocation": "enough food",
+    "example": "We have enough food for everyone.",
+    "exampleZh": "我们有足够所有人吃的食物。"
+  },
+  {
+    "id": "2-9",
+    "en": "taste",
+    "zh": "味道",
+    "collocation": "a sweet taste",
+    "example": "This apple has a sweet taste.",
+    "exampleZh": "这个苹果吃起来很甜。"
+  },
+  {
+    "id": "2-10",
+    "en": "healthy",
+    "zh": "健康的",
+    "collocation": "a healthy lunch",
+    "example": "She packs a healthy lunch.",
+    "exampleZh": "她打包了一份健康午餐。"
+  },
+  {
+    "id": "2-11",
+    "en": "recipe",
+    "zh": "食谱",
+    "collocation": "a simple recipe",
+    "example": "This is a simple recipe.",
+    "exampleZh": "这是一份简单的食谱。"
+  },
+  {
+    "id": "3-0",
+    "en": "station",
+    "zh": "车站",
+    "collocation": "at the station",
+    "example": "I will meet you at the station.",
+    "exampleZh": "我会在车站见你。"
+  },
+  {
+    "id": "3-1",
+    "en": "ticket",
+    "zh": "票",
+    "collocation": "buy a ticket",
+    "example": "You can buy a ticket here.",
+    "exampleZh": "你可以在这里买票。"
+  },
+  {
+    "id": "3-2",
+    "en": "turn",
+    "zh": "转弯",
+    "collocation": "turn left",
+    "example": "Turn left at the next street.",
+    "exampleZh": "在下一条街左转。"
+  },
+  {
+    "id": "3-3",
+    "en": "straight",
+    "zh": "直地",
+    "collocation": "go straight",
+    "example": "Go straight for two minutes.",
+    "exampleZh": "直走两分钟。"
+  },
+  {
+    "id": "3-4",
+    "en": "across",
+    "zh": "穿过",
+    "collocation": "across the road",
+    "example": "The bank is across the road.",
+    "exampleZh": "银行在马路对面。"
+  },
+  {
+    "id": "3-5",
+    "en": "minute",
+    "zh": "分钟",
+    "collocation": "ten minutes",
+    "example": "The walk takes ten minutes.",
+    "exampleZh": "步行需要十分钟。"
+  },
+  {
+    "id": "3-6",
+    "en": "journey",
+    "zh": "旅程",
+    "collocation": "a short journey",
+    "example": "It was a short journey.",
+    "exampleZh": "这是一段短途旅行。"
+  },
+  {
+    "id": "3-7",
+    "en": "map",
+    "zh": "地图",
+    "collocation": "read a map",
+    "example": "Can you read a map?",
+    "exampleZh": "你会看地图吗？"
+  },
+  {
+    "id": "3-8",
+    "en": "late",
+    "zh": "迟的",
+    "collocation": "arrive late",
+    "example": "Please do not arrive late.",
+    "exampleZh": "请不要迟到。"
+  },
+  {
+    "id": "3-9",
+    "en": "wait",
+    "zh": "等待",
+    "collocation": "wait for a bus",
+    "example": "We wait for a bus near the park.",
+    "exampleZh": "我们在公园附近等公交车。"
+  },
+  {
+    "id": "3-10",
+    "en": "follow",
+    "zh": "跟随",
+    "collocation": "follow the signs",
+    "example": "Follow the signs to the exit.",
+    "exampleZh": "跟着指示牌走到出口。"
+  },
+  {
+    "id": "3-11",
+    "en": "direction",
+    "zh": "方向",
+    "collocation": "ask for directions",
+    "example": "You can ask for directions.",
+    "exampleZh": "你可以问路。"
+  },
+  {
+    "id": "4-0",
+    "en": "learn",
+    "zh": "学习",
+    "collocation": "learn a skill",
+    "example": "I want to learn a skill.",
+    "exampleZh": "我想学一项技能。"
+  },
+  {
+    "id": "4-1",
+    "en": "practice",
+    "zh": "练习",
+    "collocation": "daily practice",
+    "example": "Daily practice helps me improve.",
+    "exampleZh": "每天练习帮助我进步。"
+  },
+  {
+    "id": "4-2",
+    "en": "remember",
+    "zh": "记住",
+    "collocation": "remember a phrase",
+    "example": "I try to remember a phrase each day.",
+    "exampleZh": "我努力每天记住一个短语。"
+  },
+  {
+    "id": "4-3",
+    "en": "forget",
+    "zh": "忘记",
+    "collocation": "forget a word",
+    "example": "It is easy to forget a word.",
+    "exampleZh": "忘记一个单词很容易。"
+  },
+  {
+    "id": "4-4",
+    "en": "repeat",
+    "zh": "重复",
+    "collocation": "repeat a sentence",
+    "example": "Please repeat a sentence after me.",
+    "exampleZh": "请跟着我重复一个句子。"
+  },
+  {
+    "id": "4-5",
+    "en": "meaning",
+    "zh": "意思",
+    "collocation": "the meaning of a word",
+    "example": "I checked the meaning of a word.",
+    "exampleZh": "我查了一个词的意思。"
+  },
+  {
+    "id": "4-6",
+    "en": "example",
+    "zh": "例子",
+    "collocation": "give an example",
+    "example": "Can you give an example?",
+    "exampleZh": "你能举个例子吗？"
+  },
+  {
+    "id": "4-7",
+    "en": "improve",
+    "zh": "提高",
+    "collocation": "improve slowly",
+    "example": "My reading skills improve slowly.",
+    "exampleZh": "我的阅读能力在慢慢提高。"
+  },
+  {
+    "id": "4-8",
+    "en": "mistake",
+    "zh": "错误",
+    "collocation": "make a mistake",
+    "example": "It is fine to make a mistake.",
+    "exampleZh": "犯一个错误没关系。"
+  },
+  {
+    "id": "4-9",
+    "en": "review",
+    "zh": "复习",
+    "collocation": "review a lesson",
+    "example": "I review a lesson after dinner.",
+    "exampleZh": "我晚饭后复习一课。"
+  },
+  {
+    "id": "4-10",
+    "en": "habit",
+    "zh": "习惯",
+    "collocation": "build a habit",
+    "example": "We can build a habit together.",
+    "exampleZh": "我们可以一起养成一个习惯。"
+  },
+  {
+    "id": "4-11",
+    "en": "patient",
+    "zh": "耐心的",
+    "collocation": "be patient",
+    "example": "Be patient with yourself.",
+    "exampleZh": "对自己耐心一点。"
+  },
+  {
+    "id": "5-0",
+    "en": "office",
+    "zh": "办公室",
+    "collocation": "in the office",
+    "example": "I work in the office.",
+    "exampleZh": "我在办公室工作。"
+  },
+  {
+    "id": "5-1",
+    "en": "meeting",
+    "zh": "会议",
+    "collocation": "have a meeting",
+    "example": "We have a meeting at ten.",
+    "exampleZh": "我们十点开会。"
+  },
+  {
+    "id": "5-2",
+    "en": "message",
+    "zh": "消息",
+    "collocation": "send a message",
+    "example": "Please send a message to Ben.",
+    "exampleZh": "请给本发一条消息。"
+  },
+  {
+    "id": "5-3",
+    "en": "reply",
+    "zh": "回复",
+    "collocation": "reply to an email",
+    "example": "I need to reply to an email.",
+    "exampleZh": "我需要回复一封邮件。"
+  },
+  {
+    "id": "5-4",
+    "en": "please",
+    "zh": "请",
+    "collocation": "please let me know",
+    "example": "Please let me know the time.",
+    "exampleZh": "请告诉我时间。"
+  },
+  {
+    "id": "5-5",
+    "en": "request",
+    "zh": "请求",
+    "collocation": "a polite request",
+    "example": "This is a polite request.",
+    "exampleZh": "这是一个礼貌的请求。"
+  },
+  {
+    "id": "5-6",
+    "en": "project",
+    "zh": "项目",
+    "collocation": "a small project",
+    "example": "We are working on a small project.",
+    "exampleZh": "我们正在做一个小项目。"
+  },
+  {
+    "id": "5-7",
+    "en": "finish",
+    "zh": "完成",
+    "collocation": "finish a task",
+    "example": "I will finish a task before lunch.",
+    "exampleZh": "我会在午饭前完成一项任务。"
+  },
+  {
+    "id": "5-8",
+    "en": "deadline",
+    "zh": "截止时间",
+    "collocation": "meet a deadline",
+    "example": "We worked hard to meet a deadline.",
+    "exampleZh": "我们努力赶上截止日期。"
+  },
+  {
+    "id": "5-9",
+    "en": "attach",
+    "zh": "附上",
+    "collocation": "attach a file",
+    "example": "Please attach a file to your email.",
+    "exampleZh": "请在邮件中附上一个文件。"
+  },
+  {
+    "id": "5-10",
+    "en": "available",
+    "zh": "有空的",
+    "collocation": "available on Monday",
+    "example": "I am available on Monday.",
+    "exampleZh": "我星期一有空。"
+  },
+  {
+    "id": "5-11",
+    "en": "confirm",
+    "zh": "确认",
+    "collocation": "confirm the time",
+    "example": "Can you confirm the time?",
+    "exampleZh": "你能确认一下时间吗？"
+  },
+  {
+    "id": "6-0",
+    "en": "weekend",
+    "zh": "周末",
+    "collocation": "at the weekend",
+    "example": "We visit friends at the weekend.",
+    "exampleZh": "我们在周末拜访朋友。"
+  },
+  {
+    "id": "6-1",
+    "en": "enjoy",
+    "zh": "喜欢",
+    "collocation": "enjoy reading",
+    "example": "I enjoy reading short stories.",
+    "exampleZh": "我喜欢读短篇故事。"
+  },
+  {
+    "id": "6-2",
+    "en": "hobby",
+    "zh": "爱好",
+    "collocation": "a new hobby",
+    "example": "Photography is a new hobby for me.",
+    "exampleZh": "摄影对我来说是一项新爱好。"
+  },
+  {
+    "id": "6-3",
+    "en": "invite",
+    "zh": "邀请",
+    "collocation": "invite a friend",
+    "example": "I will invite a friend to dinner.",
+    "exampleZh": "我会邀请一位朋友吃晚饭。"
+  },
+  {
+    "id": "6-4",
+    "en": "join",
+    "zh": "参加",
+    "collocation": "join a club",
+    "example": "She wants to join a club.",
+    "exampleZh": "她想加入一个俱乐部。"
+  },
+  {
+    "id": "6-5",
+    "en": "spend",
+    "zh": "花费",
+    "collocation": "spend time",
+    "example": "We spend time outside.",
+    "exampleZh": "我们在户外度过一些时间。"
+  },
+  {
+    "id": "6-6",
+    "en": "outside",
+    "zh": "在外面",
+    "collocation": "play outside",
+    "example": "The children play outside after school.",
+    "exampleZh": "孩子们放学后在外面玩。"
+  },
+  {
+    "id": "6-7",
+    "en": "photo",
+    "zh": "照片",
+    "collocation": "take a photo",
+    "example": "May I take a photo?",
+    "exampleZh": "我可以拍张照吗？"
+  },
+  {
+    "id": "6-8",
+    "en": "relax",
+    "zh": "放松",
+    "collocation": "relax at home",
+    "example": "I like to relax at home.",
+    "exampleZh": "我喜欢在家放松。"
+  },
+  {
+    "id": "6-9",
+    "en": "plan",
+    "zh": "计划",
+    "collocation": "make a plan",
+    "example": "Let us make a plan for Saturday.",
+    "exampleZh": "我们为星期六做个计划吧。"
+  },
+  {
+    "id": "6-10",
+    "en": "perhaps",
+    "zh": "也许",
+    "collocation": "perhaps tomorrow",
+    "example": "Perhaps tomorrow will be sunny.",
+    "exampleZh": "也许明天天气会晴朗。"
+  },
+  {
+    "id": "6-11",
+    "en": "experience",
+    "zh": "经历",
+    "collocation": "a new experience",
+    "example": "It was a new experience for us.",
+    "exampleZh": "这对我们来说是一次新体验。"
+  },
+  {
+    "id": "7-0",
+    "en": "walk",
+    "zh": "走路",
+    "collocation": "take a walk",
+    "example": "Let us take a walk after lunch.",
+    "exampleZh": "我们午饭后散步吧。"
+  },
+  {
+    "id": "7-1",
+    "en": "water",
+    "zh": "水",
+    "collocation": "drink water",
+    "example": "Remember to drink water.",
+    "exampleZh": "记得喝水。"
+  },
+  {
+    "id": "7-2",
+    "en": "sleep",
+    "zh": "睡觉",
+    "collocation": "sleep well",
+    "example": "I sleep well after a quiet evening.",
+    "exampleZh": "度过一个安静的晚上后，我睡得很好。"
+  },
+  {
+    "id": "7-3",
+    "en": "exercise",
+    "zh": "锻炼",
+    "collocation": "gentle exercise",
+    "example": "Gentle exercise can help me relax.",
+    "exampleZh": "轻度运动可以帮助我放松。"
+  },
+  {
+    "id": "7-4",
+    "en": "tired",
+    "zh": "疲劳的",
+    "collocation": "feel tired",
+    "example": "I feel tired after work.",
+    "exampleZh": "下班后我感到疲倦。"
+  },
+  {
+    "id": "7-5",
+    "en": "energy",
+    "zh": "精力",
+    "collocation": "more energy",
+    "example": "I have more energy in the morning.",
+    "exampleZh": "我早上精力更充沛。"
+  },
+  {
+    "id": "7-6",
+    "en": "body",
+    "zh": "身体",
+    "collocation": "move your body",
+    "example": "Stand up and move your body.",
+    "exampleZh": "站起来活动一下身体。"
+  },
+  {
+    "id": "7-7",
+    "en": "break",
+    "zh": "休息",
+    "collocation": "take a break",
+    "example": "It is time to take a break.",
+    "exampleZh": "该休息一会儿了。"
+  },
+  {
+    "id": "7-8",
+    "en": "regular",
+    "zh": "规律的",
+    "collocation": "regular exercise",
+    "example": "I enjoy regular exercise.",
+    "exampleZh": "我喜欢有规律地锻炼。"
+  },
+  {
+    "id": "7-9",
+    "en": "enough",
+    "zh": "足够的",
+    "collocation": "enough sleep",
+    "example": "We all need enough sleep.",
+    "exampleZh": "我们都需要充足的睡眠。"
+  },
+  {
+    "id": "7-10",
+    "en": "better",
+    "zh": "更好的",
+    "collocation": "feel better",
+    "example": "I feel better today.",
+    "exampleZh": "今天我感觉好些了。"
+  },
+  {
+    "id": "7-11",
+    "en": "balance",
+    "zh": "平衡",
+    "collocation": "find a balance",
+    "example": "I try to find a balance between work and rest.",
+    "exampleZh": "我努力在工作与休息之间找到平衡。"
+  },
+  {
+    "id": "8-0",
+    "en": "travel",
+    "zh": "旅行",
+    "collocation": "travel by train",
+    "example": "We travel by train in summer.",
+    "exampleZh": "我们夏天乘火车旅行。"
+  },
+  {
+    "id": "8-1",
+    "en": "hotel",
+    "zh": "旅馆",
+    "collocation": "book a hotel",
+    "example": "I need to book a hotel.",
+    "exampleZh": "我需要预订一家旅馆。"
+  },
+  {
+    "id": "8-2",
+    "en": "book",
+    "zh": "预订",
+    "collocation": "book a room",
+    "example": "Can I book a room for two nights?",
+    "exampleZh": "我能订一个住两晚的房间吗？"
+  },
+  {
+    "id": "8-3",
+    "en": "stay",
+    "zh": "停留",
+    "collocation": "stay for two nights",
+    "example": "We will stay for two nights.",
+    "exampleZh": "我们会住两晚。"
+  },
+  {
+    "id": "8-4",
+    "en": "return",
+    "zh": "返回",
+    "collocation": "return home",
+    "example": "I return home on Sunday.",
+    "exampleZh": "我星期天回家。"
+  },
+  {
+    "id": "8-5",
+    "en": "information",
+    "zh": "信息",
+    "collocation": "useful information",
+    "example": "Thank you for the useful information.",
+    "exampleZh": "谢谢你提供有用的信息。"
+  },
+  {
+    "id": "8-6",
+    "en": "luggage",
+    "zh": "行李",
+    "collocation": "carry luggage",
+    "example": "I do not want to carry luggage far.",
+    "exampleZh": "我不想提着行李走很远。"
+  },
+  {
+    "id": "8-7",
+    "en": "check",
+    "zh": "检查",
+    "collocation": "check the address",
+    "example": "Please check the address before you leave.",
+    "exampleZh": "出发前请核对地址。"
+  },
+  {
+    "id": "8-8",
+    "en": "arrange",
+    "zh": "安排",
+    "collocation": "arrange a visit",
+    "example": "We will arrange a visit next week.",
+    "exampleZh": "我们下周会安排一次参观。"
+  },
+  {
+    "id": "8-9",
+    "en": "comfortable",
+    "zh": "舒适的",
+    "collocation": "a comfortable room",
+    "example": "This is a comfortable room.",
+    "exampleZh": "这是一个舒适的房间。"
+  },
+  {
+    "id": "8-10",
+    "en": "include",
+    "zh": "包括",
+    "collocation": "include breakfast",
+    "example": "Does the price include breakfast?",
+    "exampleZh": "价格包含早餐吗？"
+  },
+  {
+    "id": "8-11",
+    "en": "reservation",
+    "zh": "预订",
+    "collocation": "confirm a reservation",
+    "example": "Please confirm a reservation for two people.",
+    "exampleZh": "请确认一下两个人的预订。"
+  },
+  {
+    "id": "9-0",
+    "en": "progress",
+    "zh": "进步",
+    "collocation": "make progress",
+    "example": "We make progress through practice.",
+    "exampleZh": "我们通过练习取得进步。"
+  },
+  {
+    "id": "9-1",
+    "en": "goal",
+    "zh": "目标",
+    "collocation": "reach a goal",
+    "example": "I hope to reach a goal this month.",
+    "exampleZh": "我希望这个月达成一个目标。"
+  },
+  {
+    "id": "9-2",
+    "en": "challenge",
+    "zh": "挑战",
+    "collocation": "a small challenge",
+    "example": "Try a small challenge every day.",
+    "exampleZh": "每天尝试一个小挑战。"
+  },
+  {
+    "id": "9-3",
+    "en": "confident",
+    "zh": "自信的",
+    "collocation": "feel confident",
+    "example": "I feel confident about this task.",
+    "exampleZh": "我对这项任务感到有信心。"
+  },
+  {
+    "id": "9-4",
+    "en": "compare",
+    "zh": "比较",
+    "collocation": "compare two drafts",
+    "example": "I compare two drafts to find changes.",
+    "exampleZh": "我比较两份草稿来发现变化。"
+  },
+  {
+    "id": "9-5",
+    "en": "notice",
+    "zh": "注意到",
+    "collocation": "notice a change",
+    "example": "You may notice a change after a week.",
+    "exampleZh": "一周后你也许会注意到变化。"
+  },
+  {
+    "id": "9-6",
+    "en": "explain",
+    "zh": "解释",
+    "collocation": "explain an idea",
+    "example": "Can you explain an idea in simple words?",
+    "exampleZh": "你能用简单的话解释一个想法吗？"
+  },
+  {
+    "id": "9-7",
+    "en": "reason",
+    "zh": "理由",
+    "collocation": "give a reason",
+    "example": "Please give a reason for your choice.",
+    "exampleZh": "请为你的选择给出一个理由。"
+  },
+  {
+    "id": "9-8",
+    "en": "continue",
+    "zh": "继续",
+    "collocation": "continue learning",
+    "example": "I want to continue learning.",
+    "exampleZh": "我想继续学习。"
+  },
+  {
+    "id": "9-9",
+    "en": "success",
+    "zh": "成功",
+    "collocation": "a small success",
+    "example": "Finishing my first email was a small success.",
+    "exampleZh": "写完第一封邮件是我的一个小成就。"
+  },
+  {
+    "id": "9-10",
+    "en": "support",
+    "zh": "支持",
+    "collocation": "support a friend",
+    "example": "We can support a friend who is learning.",
+    "exampleZh": "我们可以支持一位正在学习的朋友。"
+  },
+  {
+    "id": "9-11",
+    "en": "achieve",
+    "zh": "实现",
+    "collocation": "achieve a goal",
+    "example": "It takes time to achieve a goal.",
+    "exampleZh": "实现目标需要时间。"
+  }
+]

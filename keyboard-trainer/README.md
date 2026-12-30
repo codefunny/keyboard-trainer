@@ -41,3 +41,14 @@ node --test tests/training.test.js
 ```
 
 覆盖课程难度增长、25 关完整流程、解锁与存储恢复、失败重试、星级保留、动画元素生命周期、减少动态效果，以及自由练习切换。测试使用轻量 DOM 适配器，不替代真实浏览器的布局与动画视觉验收。
+
+## 技术框架与目录
+
+- **前端框架**：原生 HTML5 + CSS3 + JavaScript，无 React/Vue、UI 库、打包器或运行时依赖。
+- **界面与动画**：CSS Grid/Flexbox 响应式布局；CSS keyframes 实现彩纸、徽章、星级动画；跟随系统减少动态效果设置。
+- **训练引擎**：原生 DOM 输入事件、`performance.now()` 与定时器；`curriculum.js` 负责课程数据、文本生成和通关评级，`app.js` 负责键盘提示和交互。
+- **存储**：`localStorage` 保存最高速度与关卡星级，无服务器和数据库。
+- **测试**：Node.js 内置 `node:test` + `assert`，DOM 适配器验证输入与关卡流程，无第三方测试依赖。
+- **部署**：GitHub Actions 测试后由 GitHub Pages 静态托管，当前入口为 https://codefunny.github.io/keyboard-trainer/keyboard-trainer/；站点根路径是多项目首页。
+
+文件分工：`index.html` 页面结构，`style.css` 视觉与响应式，`curriculum.js` 课程和评级，`app.js` 训练状态与交互，`tests/training.test.js` 自动检查。

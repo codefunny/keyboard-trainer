@@ -4,6 +4,7 @@ on:
   push:
     branches: [master]
     paths:
+      - 'portal/**'
       - 'keyboard-trainer/**'
       - 'english-path/**'
       - '.github/workflows/pages.yml'
@@ -39,12 +40,15 @@ jobs:
       - name: Check English learning flows
         run: npm test
         working-directory: english-path
+      - name: Check project portal
+        run: node --test portal/tests/*.test.js
       - name: Prepare static website
         run: |
-          mkdir -p _site
-          cp keyboard-trainer/index.html keyboard-trainer/style.css keyboard-trainer/app.js keyboard-trainer/curriculum.js _site/
-          mkdir -p _site/english-path
-          cp english-path/index.html english-path/style.css english-path/app.js english-path/course.js _site/english-path/
+          mkdir -p _site/keyboard-trainer _site/english-path/licenses
+          cp portal/index.html portal/style.css portal/app.js portal/projects.js _site/
+          cp keyboard-trainer/index.html keyboard-trainer/style.css keyboard-trainer/app.js keyboard-trainer/curriculum.js _site/keyboard-trainer/
+          cp english-path/index.html english-path/style.css english-path/app.js english-path/course.js english-path/vocabulary.js english-path/VOCABULARY-SOURCES.md _site/english-path/
+          cp english-path/licenses/* _site/english-path/licenses/
           touch _site/.nojekyll
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

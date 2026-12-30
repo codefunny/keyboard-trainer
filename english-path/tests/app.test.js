@@ -13,7 +13,7 @@ function start(saved, options={}){
   w.HTMLDialogElement.prototype.showModal=function(){this.open=true;};w.HTMLDialogElement.prototype.close=function(){this.open=false;};
   if(saved)w.localStorage.setItem('leaf-english-v1',typeof saved==='string'?saved:JSON.stringify(saved));
   if(options.speech!==false){w.SpeechSynthesisUtterance=class{constructor(text){this.text=text;}};w.speechSynthesis={getVoices:()=>[{lang:'en-US',name:'Test English'}],cancel(){cancels++;pending=null;},speak(u){spoken.push(u);pending=u;u.onstart?.();}};}
-  w.eval(fs.readFileSync(path.join(__dirname,'../course.js'),'utf8'));w.eval(fs.readFileSync(path.join(__dirname,'../app.js'),'utf8'));
+  w.eval(fs.readFileSync(path.join(__dirname,'../vocabulary.js'),'utf8'));w.eval(fs.readFileSync(path.join(__dirname,'../course.js'),'utf8'));w.eval(fs.readFileSync(path.join(__dirname,'../app.js'),'utf8'));
   const $=id=>w.document.getElementById(id),click=id=>$(id).click();
   return {dom,w,$,click,spoken,get cancels(){return cancels;},finishSpeech(){pending?.onend?.();},
     saved:()=>JSON.parse(w.localStorage.getItem('leaf-english-v1')),
@@ -66,12 +66,12 @@ test('timers track elapsed wall time, pause, reset and stop when navigating',()=
 
 test('word mastery requires a reveal and two learning days, survives reload and allows safe custom words',()=>{
   const a=start();let saved;try{
-    a.click('knowWord');assert.equal(a.saved()?.vocab['0-0'],undefined);a.click('revealWord');a.click('knowWord');assert.equal(a.saved().vocab['0-0'].level,1);
-    a.selectDay(1);a.click('revealWord');a.click('knowWord');assert.equal(a.saved().vocab['0-0'].level,1);
+    a.click('knowWord');assert.equal(a.saved()?.vocab['w-the'],undefined);a.click('revealWord');a.click('knowWord');assert.equal(a.saved().vocab['w-the'].level,1);
+    a.selectDay(1);a.click('revealWord');a.click('knowWord');assert.equal(a.saved().vocab['w-the'].level,1);
     saved=a.saved();
   }finally{a.close();}
-  const b=start(saved);try{b.click('revealWord');b.click('knowWord');assert.equal(b.saved().vocab['0-0'].level,1);b.selectDay(2);b.click('revealWord');b.click('knowWord');assert.equal(b.saved().vocab['0-0'].level,2);assert.match(b.$('knownWords').textContent,/1/);
-    b.click('openVocabBook');b.input('customEn','<script>alert(1)</script>');b.input('customZh','just text');b.$('customWordForm').dispatchEvent(new b.w.Event('submit',{cancelable:true}));assert.equal(b.$('customWords').querySelector('script'),null);assert.equal(b.saved().notes.length,1);
+  const b=start(saved);try{b.click('revealWord');b.click('knowWord');assert.equal(b.saved().vocab['w-the'].level,1);b.selectDay(2);b.click('openVocabBook');b.input('vocabSearch','the');const review=b.w.document.querySelector('[data-review-word="w-the"]');review.closest('details').open=true;review.click();assert.equal(b.saved().vocab['w-the'].level,2);assert.match(b.$('knownWords').textContent,/1/);
+    b.input('customEn','<script>alert(1)</script>');b.input('customZh','just text');b.$('customWordForm').dispatchEvent(new b.w.Event('submit',{cancelable:true}));assert.equal(b.$('customWords').querySelector('script'),null);assert.equal(b.saved().notes.length,1);
   }finally{b.close();}
 });
 
@@ -89,3 +89,17 @@ test('JSON import validates files, requires confirmation, replaces records, and 
 });
 
 test('extra review is available in 30-minute mode without adding a required task',()=>{const a=start();try{a.selectDay(7);a.click('mode30');a.click('extraReview');assert.match(a.$('taskContent').textContent,/20 个词/);assert.equal(a.w.document.querySelectorAll('[data-done]').length,4);a.input('reflection','This week I learned to write.');assert.equal(a.saved().days[7].reflection,'This week I learned to write.');}finally{a.close();}});
+
+test('full dictionary searches, paginates, filters, speaks examples and persists records beyond the old 500 limit',()=>{
+  const a=start();let saved;try{
+    a.click('openVocabBook');assert.match(a.$('vocabResultCount').textContent,/2000/);assert.equal(a.w.document.querySelectorAll('.dictionary-entry').length,24);
+    a.click('vocabNextPage');assert.match(a.$('vocabPageLabel').textContent,/2 \/ 84/);
+    a.input('vocabSearch','reservation');assert.match(a.$('vocabResults').textContent,/reservation/);assert(a.w.document.querySelectorAll('.dictionary-entry').length>=1);
+    const detail=a.w.document.querySelector('[data-speak-example="w-reservation"]').closest('details');detail.open=true;a.w.document.querySelector('[data-speak-example="w-reservation"]').click();assert.match(a.spoken.at(-1).text,/reservation/);
+    a.w.document.querySelector('[data-review-word="w-reservation"]').click();assert.equal(a.saved().vocab['w-reservation'].level,1);saved=a.saved();
+    a.input('vocabSearch','<img src=x>');assert.equal(a.$('vocabResults').querySelector('img'),null);assert.match(a.$('vocabResults').textContent,/没有找到/);
+    a.input('vocabSearch','');a.$('vocabStage').value='2';a.$('vocabStage').dispatchEvent(new a.w.Event('change'));assert.match(a.$('vocabResultCount').textContent,/找到 500/);
+    a.$('vocabStatus').value='known';a.$('vocabStatus').dispatchEvent(new a.w.Event('change'));assert.match(a.$('vocabResultCount').textContent,/找到 0/);
+  }finally{a.close();}
+  const b=start(saved);try{assert.equal(b.saved()?.vocab['w-reservation']?.level,1);b.click('openVocabBook');b.$('vocabStatus').value='learning';b.$('vocabStatus').dispatchEvent(new b.w.Event('change'));assert.match(b.$('vocabResults').textContent,/reservation/);}finally{b.close();}
+});

@@ -1,0 +1,12 @@
+{
+  "count": 2000,
+  "uniqueHeadwords": 2000,
+  "examples": 1985,
+  "maximumExampleReuse": 3,
+  "ecdictRevision": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+  "corpusRevision": "18a1eb450e8411c2eb0157d5011315ad83d286a0",
+  "inputSha256": {
+    "ecdict.csv": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+    "cmn-full.txt": "8f89398780d00630b4347292a849ccadeaf3395e748788aabc14319bb2affb49"
+  }
+}
