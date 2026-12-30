@@ -1,10 +1,11 @@
-name: Deploy KEYFLOW to GitHub Pages
+name: Deploy learning sites to GitHub Pages
 
 on:
   push:
     branches: [master]
     paths:
       - 'keyboard-trainer/**'
+      - 'english-path/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -32,10 +33,18 @@ jobs:
           node-version: '22'
       - name: Check training logic
         run: node --test keyboard-trainer/tests/training.test.js
+      - name: Install English site test dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: english-path
+      - name: Check English learning flows
+        run: npm test
+        working-directory: english-path
       - name: Prepare static website
         run: |
           mkdir -p _site
           cp keyboard-trainer/index.html keyboard-trainer/style.css keyboard-trainer/app.js keyboard-trainer/curriculum.js _site/
+          mkdir -p _site/english-path
+          cp english-path/index.html english-path/style.css english-path/app.js english-path/course.js _site/english-path/
           touch _site/.nojekyll
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
